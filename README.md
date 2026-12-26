@@ -13,7 +13,7 @@
   <a href="https://scholar.google.com/citations?user=n6LMtKBWGHsC&amp;hl=zh-CN"><img src="./assets/scholar.svg" height="29" alt="Google Scholar"></a>
   <a href="https://tops.tongji.edu.cn/"><img src="./assets/tops.svg" height="29" alt="TOPS Research Group"></a>
   <a href="https://orcid.org/0009-0002-8891-1636"><img src="./assets/orcid.svg" height="29" alt="ORCID"></a>
-  <a href="https://github.com/BoyaoPeng0309?tab=followers"><img src="./assets/followers.svg" height="29" alt="GitHub followers"></a>
+  <a href="https://github.com/BoyaoPeng0309?tab=followers"><img src="./assets/github-followers.svg" height="29" alt="GitHub followers"></a>
 </p>
 
 ## Research
