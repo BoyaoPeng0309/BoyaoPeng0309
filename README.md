@@ -1,38 +1,47 @@
 <p align="center">
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/shanghai-mobile-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/shanghai-still.svg">
-  <source media="(max-width: 640px)" srcset="./assets/shanghai-mobile.svg">
-  <img src="./assets/shanghai.svg" width="100%" alt="Boyao Peng · Autonomous driving · Tongji University · Shanghai, China">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/road-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/road-still.svg">
+  <source media="(max-width: 640px)" srcset="./assets/road-mobile.svg">
+  <img src="./assets/road.svg" width="100%" alt="Boyao Peng">
 </picture>
 </p>
 
 <p align="center">
-  <a href="https://en.tongji.edu.cn/"><img src="./assets/tongji.svg" height="29" alt="Tongji University"></a>
-  <a href="https://github.com/BoyaoPeng0309?tab=stars"><img src="./assets/stars.svg" height="29" alt="My GitHub stars"></a>
+  <a href="https://github.com/BoyaoPeng0309"><img src="./assets/github.svg" height="29" alt="GitHub"></a>
+  <a href="mailto:pengby@tongji.edu.cn"><img src="./assets/email.svg" height="29" alt="Email"></a>
+  <a href="https://scholar.google.com/citations?user=n6LMtKBWGHsC&amp;hl=zh-CN"><img src="./assets/scholar.svg" height="29" alt="Google Scholar"></a>
+  <a href="https://tops.tongji.edu.cn/"><img src="./assets/tops.svg" height="29" alt="TOPS Research Group"></a>
+  <a href="https://orcid.org/0009-0002-8891-1636"><img src="./assets/orcid.svg" height="29" alt="ORCID"></a>
   <a href="https://github.com/BoyaoPeng0309?tab=followers"><img src="./assets/followers.svg" height="29" alt="GitHub followers"></a>
 </p>
 
 ## Research
 
-**What if the car had braked one second earlier?** I study questions like this by reconstructing real traffic scenes and testing how different driving decisions change the outcome.
+<p align="center">
+  <strong>Autonomous&nbsp;Driving</strong> &emsp;
+  <strong>In&#8209;Vehicle&nbsp;AI&nbsp;Safety</strong> &emsp;
+  <strong>Traffic&nbsp;Simulation</strong> &emsp;
+  <strong>Automotive&nbsp;Engineering</strong>
+</p>
 
 <p align="center">
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/scenes-still.svg">
-  <img src="./assets/scenes.svg" width="100%" alt="Three illustrations showing a camera view, simulated driving paths, and a potential collision at an intersection.">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/research-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/research-still.svg">
+  <source media="(max-width: 640px)" srcset="./assets/research-mobile.svg">
+  <img src="./assets/research.svg" width="100%" alt="Driving in rain, traffic at an intersection, and an automotive wind tunnel">
 </picture>
 </p>
 
-**01 · From video to closed-loop tests**<br>I use AI agents to turn single-camera footage of everyday driving and crashes into interactive scenarios. In a closed-loop test, each decision changes what the vehicle sees next.
+## Selected Publications
 
-**02 · Dual-domain simulation**<br>I pair visual simulation with vehicle dynamics to test how the same driving policy handles poor visibility, reduced grip, or both.
+**[Aligning with Human Values to Enhance Interaction: An eHMI-Mediated Lane-Changing Negotiation Strategy Using Bayesian Inference](https://arxiv.org/abs/2511.22061)**<br>**Boyao Peng**, Linkun Liu<br>*arXiv preprint* · 2025
 
-**03 · Crash analysis**<br>I trace how road users interact in the seconds before a crash and look for patterns that recur across cases.
+**[Methods for Addressing Pavement Defects Based on Digital Twin Technology—A Case Study of Snow and Water Accumulation on Road Surface](https://doi.org/10.1051/e3sconf/202451204015)**<br>Shaoxuan Zhu, **Boyao Peng**, Dian Li, Yixuan Bai, Xinyu Liu, Yihao Li<br>*E3S Web of Conferences* · 2024
 
-<p align="center">
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/route-still.svg">
-  <img src="./assets/route.svg" width="100%" alt="">
-</picture>
-</p>
+**[Free-flow tolling system for expressway with fusion of 5G communication and high-precision positioning technology](https://doi.org/10.1117/12.3030779)**<br>**Boyao Peng**, Lexing Zhang, Enkai Li, Yin Feng, Ying Zhang, Li Zhong<br>*SCEPT* · 2024
+
+**[Lane level joint control of off-ramp and main line speed guidance on expressway in rainy weather](https://arxiv.org/abs/2403.14172)**<br>**Boyao Peng**, Lexing Zhang, Enkai Li<br>*arXiv preprint* · 2024
+
+## Open-Source & Benchmarks
