@@ -1,0 +1,43 @@
+name: Public contribution drive
+on:
+  schedule:
+    - cron: '23 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/drive.yml', 'scripts/contributions.py']
+
+permissions:
+  contents: write
+concurrency:
+  group: public-contribution-drive
+  cancel-in-progress: false
+
+jobs:
+  render:
+    if: github.repository == 'BoyaoPeng0309/BoyaoPeng0309' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Draw the public calendar
+        run: python3 scripts/contributions.py "$RUNNER_TEMP/calendar"
+      - name: Publish only the SVG files on profile-motion
+        shell: bash
+        run: |
+          set -eu
+          git fetch --depth=1 origin refs/heads/profile-motion
+          git worktree add --detach "$RUNNER_TEMP/published" FETCH_HEAD
+          cd "$RUNNER_TEMP/published"
+          for name in drive.svg drive-dark.svg drive-still.svg drive-dark-still.svg; do
+            install -m 0644 "$RUNNER_TEMP/calendar/$name" "$name"
+            git add -- "$name"
+          done
+          if git diff --cached --quiet; then
+            echo 'Calendar is already current.'
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public contribution calendar"
+          git push origin HEAD:refs/heads/profile-motion
