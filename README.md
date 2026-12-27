@@ -26,19 +26,19 @@
 
 <p align="center">
 <picture>
-  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce)" srcset="./assets/topics-mobile-still.svg">
+  <source media="(max-width: 640px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 939px) and (prefers-reduced-motion: reduce)" srcset="./assets/topics-mobile-still.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/topics-still.svg">
-  <source media="(max-width: 640px)" srcset="./assets/topics-mobile.svg">
+  <source media="(max-width: 640px), (min-width: 768px) and (max-width: 939px)" srcset="./assets/topics-mobile.svg">
   <img src="./assets/topics.svg" width="100%" alt="Autonomous Driving · In-Vehicle AI Safety · Traffic Simulation · Automotive Engineering">
 </picture>
 </p>
 
-## Selected Publications
+# Publications
 
-- **`arXiv 2025`** <sub><em><a href="https://arxiv.org/abs/2511.22061">Aligning with Human Values to Enhance Interaction: An eHMI-Mediated Lane-Changing Negotiation Strategy Using Bayesian Inference</a></em></sub>
-- **`E3S 2024`** <sub><em><a href="https://doi.org/10.1051/e3sconf/202451204015">Methods for Addressing Pavement Defects Based on Digital Twin Technology—A Case Study of Snow and Water Accumulation on Road Surface</a></em></sub>
-- **`SCEPT 2024`** <sub><em><a href="https://doi.org/10.1117/12.3030779">Free-flow tolling system for expressway with fusion of 5G communication and high-precision positioning technology</a></em></sub>
-- **`arXiv 2024`** <sub><em><a href="https://arxiv.org/abs/2403.14172">Lane level joint control of off-ramp and main line speed guidance on expressway in rainy weather</a></em></sub>
+- **`arXiv 2025`** <em><a href="https://arxiv.org/abs/2511.22061">Aligning with Human Values to Enhance Interaction: An eHMI-Mediated Lane-Changing Negotiation Strategy Using Bayesian Inference</a></em>
+- **`E3S 2024`** <em><a href="https://doi.org/10.1051/e3sconf/202451204015">Methods for Addressing Pavement Defects Based on Digital Twin Technology—A Case Study of Snow and Water Accumulation on Road Surface</a></em>
+- **`SCEPT 2024`** <em><a href="https://doi.org/10.1117/12.3030779">Free-flow tolling system for expressway with fusion of 5G communication and high-precision positioning technology</a></em>
+- **`arXiv 2024`** <em><a href="https://arxiv.org/abs/2403.14172">Lane level joint control of off-ramp and main line speed guidance on expressway in rainy weather</a></em>
 
 ## Open-Source & Benchmarks
 
